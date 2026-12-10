@@ -1,6 +1,6 @@
 /* Ninho — Modo ao vivo: o mesmo site aberto em vários aparelhos fica sincronizado.
  *
- * No site publicado (pedropinto2828.github.io) o modo ao vivo liga-se sozinho:
+ * No site publicado (pedropinto0728-cell.github.io e pedropinto2828.github.io) o modo ao vivo liga-se sozinho:
  * o que se faz num aparelho (ligar a ventoinha, abrir a janela, escolher um
  * cenário, mexer numa barra do simulador, mudar de modo ou de página) acontece
  * também em todos os outros que tenham o site aberto.

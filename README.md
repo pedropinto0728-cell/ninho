@@ -4,5 +4,5 @@ Site da PAP de Pedro Miguel Borges Pinto (Programador de Informática, Profitecl
 
 Abre em modo de demonstração, com a casa em 3D no Início e, por baixo, o simulador de ambiente.
 
-Endereço: https://pedropinto2828.github.io/ninho/
+Endereço: https://pedropinto0728-cell.github.io/ninho/
 Para controlar a maquete real, o site tem de ser aberto na rede da casa (ver o README do projeto completo).
